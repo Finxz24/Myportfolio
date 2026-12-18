@@ -41,8 +41,8 @@ export const SKILL_GROUPS = [
 ];
 
 export const INTERESTS = [
-  'Beyond the projects I build, I like staying current with interface design and web development. I keep up with React, Next.js, TypeScript, and Figma, and with how layout, motion, and small details change the way a screen feels.',
-  'I also like taking an idea through to something people can use. That includes web apps such as PhotobothUs and Rushume, a browser tool for pixel art, and EaseArm, a device built with Arduino, C++, and sensors.',
+  'Beyond my coursework, I enjoy keeping up with interface design and web development, especially React, Next.js, TypeScript, and Figma, and how layout, motion, and small details shape how a product feels. I like taking an idea from concept to something people can actually use.',
+  'Outside of tech, I spend my time working out at the gym, playing badminton, and gaming. Training consistently keeps me disciplined and focused, while badminton and games give me a competitive outlet and a way to unwind with friends.',
 ];
 
 export const AWARDS = [];

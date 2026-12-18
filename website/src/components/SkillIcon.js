@@ -25,13 +25,17 @@ function Mark({ children }) {
   );
 }
 
+const BADGE_LABELS = {
+  'C++': 'C++',
+  'C#': 'C#',
+  '.NET': '.NET',
+  JavaScript: 'JS',
+  PHP: 'PHP',
+  TypeScript: 'TS',
+};
+
 export default function SkillIcon({ name }) {
-  if (name === 'C++') return <Badge letters="C++" />;
-  if (name === 'C#') return <Badge letters="C#" />;
-  if (name === '.NET') return <Badge letters=".NET" />;
-  if (name === 'JavaScript') return <Badge letters="JS" />;
-  if (name === 'PHP') return <Badge letters="PHP" />;
-  if (name === 'TypeScript') return <Badge letters="TS" />;
+  if (BADGE_LABELS[name]) return <Badge letters={BADGE_LABELS[name]} />;
 
   if (name === 'MS SQL Server' || name === 'MySQL/MariaDB' || name === 'MS Access') {
     return (
