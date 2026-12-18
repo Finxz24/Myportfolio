@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { DEFAULT_PROJECTS } from '../constants/projects';
+import GitHubActivity from './GitHubActivity';
 
 const CATEGORIES = ['All', ...new Set(DEFAULT_PROJECTS.map((project) => project.tag))];
 
@@ -86,6 +87,7 @@ export default function Work() {
           <ProjectCard key={project.id} project={project} index={index} />
         ))}
       </div>
+      <GitHubActivity />
     </section>
   );
 }
