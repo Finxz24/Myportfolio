@@ -9,7 +9,7 @@ function Badge({ letters }) {
         fontSize={letters.length > 3 ? 6.5 : letters.length > 2 ? 8 : 10}
         fontFamily="Montserrat, sans-serif"
         fontWeight="700"
-        fill="#fff"
+        fill="var(--accent-text)"
       >
         {letters}
       </text>
@@ -79,7 +79,7 @@ export default function SkillIcon({ name }) {
     return (
       <Mark>
         <circle cx="12" cy="12" r="10" fill="currentColor" />
-        <path d="M8 16.5V7.5h1.5l5.8 7.6V7.5H17v9h-1.5L9.7 8.9v7.6H8z" fill="#fff" />
+        <path d="M8 16.5V7.5h1.5l5.8 7.6V7.5H17v9h-1.5L9.7 8.9v7.6H8z" fill="var(--accent-text)" />
       </Mark>
     );
   }

@@ -22,7 +22,7 @@
   align-items: center;
   text-align: center;
   padding: 40px 0 28px;
-  background: #ffffff;
+  background: var(--bg);
   border-right: 1px solid var(--border);
   text-transform: uppercase;
   font-weight: 700;
@@ -45,15 +45,41 @@
   justify-content: center;
   width: 100%;
   padding: 20px 28px;
-  color: #000;
+  color: var(--text);
   text-decoration: none;
   font-size: 15px;
   font-weight: 700;
 }
 .sidenav-links a:hover,
 .sidenav-links a.active {
-  background: #000;
-  color: #fff;
+  background: var(--accent);
+  color: var(--accent-text);
+}
+.theme-toggle {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 210;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.theme-toggle:hover {
+  border-color: var(--accent);
+}
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  display: block;
 }
 .sidenav-toggle,
 .sidenav-backdrop { display: none; }
@@ -75,7 +101,7 @@ section {
   font-weight: 800;
   line-height: 1.1;
   margin-bottom: 28px;
-  color: #000;
+  color: var(--text);
   text-transform: uppercase;
 }
 
@@ -89,7 +115,7 @@ section {
   font-size: 22px;
   font-weight: 700;
   margin: 0 0 6px;
-  color: #000;
+  color: var(--text);
   text-transform: uppercase;
 }
 .about-meta {
@@ -98,11 +124,11 @@ section {
   color: var(--text-muted);
 }
 .about-copy p {
-  color: #000;
+  color: var(--text);
   margin-bottom: 16px;
   font-size: 16px;
 }
-.about-text a { color: #000; }
+.about-text a { color: var(--text); }
 .about-text a:not(.social-link):hover { text-decoration: underline; }
 
 .social-links {
@@ -114,12 +140,12 @@ section {
 }
 .social-link {
   display: inline-flex;
-  color: #000;
+  color: var(--text);
   text-decoration: none;
 }
 .social-link:hover {
-  background: #000;
-  color: #fff;
+  background: var(--accent);
+  color: var(--accent-text);
 }
 .social-link svg {
   width: 44px;
@@ -211,7 +237,7 @@ section {
   align-items: center;
   gap: 12px;
   font-size: 16px;
-  color: #000;
+  color: var(--text);
 }
 .skill-item svg {
   width: 22px;
@@ -223,7 +249,7 @@ section {
 .interest-copy {
   max-width: 680px;
   margin-top: 8px;
-  color: #000;
+  color: var(--text);
   font-size: 16px;
   line-height: 1.65;
 }
@@ -251,19 +277,19 @@ section {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   padding: 8px 14px;
-  background: #ffffff;
-  color: #000000;
+  background: var(--surface);
+  color: var(--text);
   border: 1px solid var(--border);
   cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 .project-tab:hover {
-  border-color: #000000;
+  border-color: var(--accent);
 }
 .project-tab.active {
-  background: #000000;
-  color: #ffffff;
-  border-color: #000000;
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
 }
 .project-tab-count {
   font-weight: 500;
@@ -283,16 +309,16 @@ section {
   width: 100%;
   min-width: 0;
   max-width: 100%;
-  background: #ffffff;
+  background: var(--surface);
   border: 1px solid var(--border);
   overflow: hidden;
   transition: border-color 0.2s ease;
 }
-.project-card:hover { border-color: #000000; }
+.project-card:hover { border-color: var(--accent); }
 .project-media {
   aspect-ratio: 16 / 10;
   width: 100%;
-  background: #f7f7f7;
+  background: var(--surface-subtle);
   border-bottom: 1px solid var(--border);
   overflow: hidden;
   display: flex;
@@ -312,7 +338,7 @@ section {
 .project-body {
   flex: 1;
   width: 100%;
-  background: #ffffff;
+  background: var(--surface);
   padding: 24px;
   display: flex;
   flex-direction: column;
@@ -338,7 +364,7 @@ section {
 }
 .project-desc {
   font-size: 15px;
-  color: #000;
+  color: var(--text);
   line-height: 1.6;
 }
 .project-date {
@@ -355,9 +381,9 @@ section {
 }
 .project-tech-tag {
   font-size: 13px;
-  color: #000;
-  background: #fff;
-  border: 1px solid #000;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
   padding: 2px 6px;
   border-radius: 3px;
 }
@@ -383,7 +409,7 @@ section {
   margin-top: 48px;
   padding: 28px;
   border: 1px solid var(--border);
-  background: #ffffff;
+  background: var(--surface);
 }
 .github-activity-header {
   display: flex;
@@ -406,7 +432,7 @@ section {
 }
 .github-activity-subtitle a,
 .github-status a {
-  color: #000000;
+  color: var(--text);
   text-decoration: none;
 }
 .github-activity-subtitle a:hover,
@@ -475,13 +501,13 @@ section {
   width: 12px;
   height: 12px;
   padding: 0;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--gh-border);
   border-radius: 2px;
-  background: #f2f2f2;
+  background: var(--gh-0);
   cursor: pointer;
 }
 .github-cell:focus-visible {
-  outline: 2px solid #000000;
+  outline: 2px solid var(--accent);
   outline-offset: 1px;
 }
 .github-cell.empty {
@@ -489,11 +515,11 @@ section {
   border-color: transparent;
   cursor: default;
 }
-.github-cell.level-0 { background: #f2f2f2; }
-.github-cell.level-1 { background: #cccccc; }
-.github-cell.level-2 { background: #8c8c8c; }
-.github-cell.level-3 { background: #404040; }
-.github-cell.level-4 { background: #000000; }
+.github-cell.level-0 { background: var(--gh-0); }
+.github-cell.level-1 { background: var(--gh-1); }
+.github-cell.level-2 { background: var(--gh-2); }
+.github-cell.level-3 { background: var(--gh-3); }
+.github-cell.level-4 { background: var(--gh-4); }
 .github-footer {
   margin-top: 16px;
   display: flex;
@@ -534,9 +560,13 @@ footer {
     left: 0;
     right: 0;
     height: 60px;
-    background: #fff;
+    background: var(--bg);
     border-bottom: 1px solid var(--border);
     z-index: 205;
+  }
+  .theme-toggle {
+    top: 8px;
+    right: 60px;
   }
   .sidenav {
     transform: translateX(-100%);
@@ -571,7 +601,7 @@ footer {
     height: 44px;
     padding: 12px;
     border: 1px solid var(--border);
-    background: #ffffff;
+    background: var(--surface);
     cursor: pointer;
   }
   .sidenav-toggle span {
